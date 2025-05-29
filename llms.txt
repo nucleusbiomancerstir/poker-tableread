@@ -1,0 +1,62 @@
+# Tableread
+
+> Tableread is a free, open-source poker HUD for Windows, macOS and Linux that shows opponent stats and pot odds over your table, built only from your own hand histories.
+
+Tableread is a desktop app for online poker players who want a simple heads-up display without paying for a full tracker. It draws one small stat box under each opponent at the table: VPIP, PFR and 3-bet on the first line, then aggression factor, one standout stat and the number of hands on the second, with a one-word tag (FISH, REG, NIT, LAG, WHALE) in the corner. A side panel shows the opponent you are in a hand with, the pot odds of the call in front of you, the equity that price needs and your outs.
+
+Every number comes from hand-history files that the player's own poker client saved for hands the player was dealt into. Tableread parses those files into a local SQLite database. The "pool average" ticks in the panel are averages of the opponents in that same database. There is no shared database, no bought or mined hands and no upload.
+
+Tableread does not give advice during a hand. It has no solver, no ranges, no "call" or "fold" output and no bot, and it never clicks anything. It does not capture the poker client's screen or read its memory; it only follows the position of the table window so the boxes sit in the right place. The pot and the bet for the pot odds panel come from the hand history; where a room writes the hand only after it ends, the panel shows a bet-size reference table instead.
+
+Poker rooms have different rules about HUDs and change them. Tableread carries a dated, built-in list with three states: Allowed (overlay on), Check (off until the player confirms having read the room's rules) and Paused (nothing drawn and nothing read while that room's table is in front). It is not affiliated with any poker room and makes no claim to be undetectable or safe on every site. Using any HUD where a room forbids it can get an account warned or closed.
+
+## Key facts
+
+- Price: free, no ads, no account, no paid tier
+- License: MIT
+- Platforms: Windows 10 / 11 (x64), macOS 12+ (Apple Silicon and Intel), Linux x64 (AppImage, .deb)
+- Version: 1.0.0 (2026-11-27)
+- Built with: Tauri 2, Rust, SQLite
+- Data: one local database file; about 4 MB per thousand hands; works offline
+- Network: only an optional check for a new version and for a newer room-rules list; both only download
+- Hand histories imported in 1.0.0: iPoker network, Winamax, 888poker
+- Room rules at time of writing (late 2026): GGPoker, CoinPoker and WPT Global ban third-party HUDs and trackers; partypoker bans tracker HUDs; PokerStars permits only the tools on its published list, and Tableread is not on it; Winamax, iPoker, 888poker and WPN/ACR are reported to allow trackers (several of these rest on secondary sources). Always check the room's own rules
+- Tableread default per room: Paused on GGPoker, PokerStars, CoinPoker, WPT Global and partypoker; Allowed on Winamax, iPoker and 888poker; Check on WPN/ACR and on any room not on the list
+- Not a full tracker: no graphs, reports, filters or leak analysis
+- For adults (18+). Real-money online poker is restricted or illegal in some countries; the tool is for study and for use where playing is legal
+
+## Features
+
+- Stat box under each opponent with six slots: VPIP / PFR / 3-bet, then AF, a standout stat and the hand count
+- Automatic player tag from VPIP, PFR and AF once there are 100 hands; boxes under 100 hands are dimmed
+- Opponent panel with went to showdown, fold to c-bet, turn bet and check-raise, each against the pool average from the player's own database
+- Pot odds panel: ratio, equity needed, outs and the chance to hit (example: call $6.25 to win $25.00 is 4.0 to 1, 20.0% needed; 9 outs is 19.6% on the river)
+- Stat box editor: drag stats from a tray into the box, with a preview at actual size
+- Player page: three large numbers, a plain-words description of past play, notes and tags
+- Room-rules list with the date each rule was checked, and a pause when a room that bans HUDs is in front
+- Import and auto-import of hand-history folders
+- Overlay opacity, text size and a hotkey that hides everything (Ctrl+Shift+H by default)
+
+## Common questions
+
+- Is Tableread really a free poker HUD? — Yes. It is free and open source under the MIT license, with no ads, account or paid tier.
+- Is a poker HUD allowed? — It depends on the room. Some rooms allow HUDs built from your own hands, others ban them, and the rules change; read the room's own rules.
+- Does Tableread work on GGPoker? — No. GGPoker bans all third-party software, so Tableread is paused there; quit it before opening that client.
+- Does Tableread work on PokerStars? — No, not at time of writing. PokerStars permits only the tools on its published list and Tableread is not on it.
+- Can I get banned for using Tableread? — Yes, if you use any HUD on a room that forbids HUDs. Tableread stays off on rooms its list marks as banning HUDs, but the list can be out of date.
+- Where do the stats come from? — Only from the player's own hand-history files. There is no shared database.
+- Does it tell me what to do in a hand? — No. It shows past statistics and the price of a call; it has no solver, ranges or bot.
+- What do VPIP, PFR and 3-bet mean? — VPIP is how often a player puts money in before the flop by choice, PFR is how often they raise before the flop, and 3-bet is how often they re-raise a raise.
+- How many hands are needed? — About 100 for VPIP and PFR, several hundred for 3-bet, a thousand or more for post-flop stats.
+- How is it different from PokerTracker 4 or Hold'em Manager 3? — Those are paid full trackers with reports and graphs plus a HUD. Tableread is only a HUD, free and open source.
+
+## Links
+
+- [README](https://github.com/nucleusbiomancerstir/poker-tableread#readme): the stat box explained part by part, a glossary of HUD stats, pot odds arithmetic, the rooms and rules table, download and FAQ
+- [Download](https://github.com/nucleusbiomancerstir/poker-tableread/releases/latest): Windows installer and portable zip, macOS universal DMG, Linux AppImage and .deb, SHA256SUMS.txt
+- [README en español](https://github.com/nucleusbiomancerstir/poker-tableread/blob/main/README.es.md): Spanish version of the README
+- [README بالعربية](https://github.com/nucleusbiomancerstir/poker-tableread/blob/main/README.ar.md): Arabic (right-to-left) version of the README
+- [README हिन्दी में](https://github.com/nucleusbiomancerstir/poker-tableread/blob/main/README.hi.md): Hindi version of the README
+- [README 简体中文版](https://github.com/nucleusbiomancerstir/poker-tableread/blob/main/README.zh-CN.md): Simplified Chinese version of the README
+- [README ภาษาไทย](https://github.com/nucleusbiomancerstir/poker-tableread/blob/main/README.th.md): Thai version of the README
+- [Design spec](https://github.com/nucleusbiomancerstir/poker-tableread/blob/main/design/DESIGN.md): palette, type, screens and the list of facts to verify before publishing
