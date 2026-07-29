@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Community chat — quick help
+    url: https://github.com/DISCORD_INVITE
+    about: Fastest way to get help with import folders, the stat box and settings.
+  - name: Ideas and votes
+    url: https://github.com/nucleusbiomancerstir/poker-tableread/discussions/categories/ideas
+    about: Suggest and upvote stats and features.
+  - name: Security vulnerability
+    url: https://github.com/nucleusbiomancerstir/poker-tableread/security/advisories/new
+    about: Please report security issues privately.
+  - name: Gambling help
+    url: https://www.begambleaware.org
+    about: Free, confidential support if poker has stopped being fun (GamCare and 1-800-GAMBLER are in the README).

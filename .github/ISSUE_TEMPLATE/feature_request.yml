@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest a stat, a setting or an improvement for Tableread
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      placeholder: "When I play four tables I cannot tell which stat box belongs to the player who just raised…"
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: How should it work? For a new stat, give its exact definition (what counts as an opportunity, what counts as a hit).
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and Discussions
+          required: true
+        - label: It uses only the player's own hand histories (no shared data, no reading of the poker client)
+          required: true
+        - label: It is not advice during a hand (no solver output, ranges, or call / fold suggestions)
+          required: true

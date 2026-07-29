@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Tableread logo">
+  <title>Tableread</title>
+  <rect width="512" height="512" rx="116" fill="#0f1114"/>
+  <rect x="116" y="116" width="280" height="280" rx="54" fill="none" stroke="#46e8ff" stroke-width="40"/>
+  <rect x="198" y="198" width="116" height="116" rx="14" fill="#46e8ff"/>
+</svg>

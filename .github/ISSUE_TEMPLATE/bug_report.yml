@@ -1,0 +1,55 @@
+name: Bug report
+description: Something is not working in Tableread
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please search [existing issues](https://github.com/nucleusbiomancerstir/poker-tableread/issues) first.
+        Remove or replace real screen names (yours and other players') in anything you attach.
+        A room changed its HUD rules? Pick "Room rules list" below and link the room's own page.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Steps to reproduce, what you expected and what you got.
+      placeholder: "1. Add the Winamax history folder  2. Open a 6-max table  3. Stat boxes appear one seat to the left"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Stat boxes / overlay, Opponent panel, Pot odds, Player page / notes / tags, Stat box editor, Room rules list, Import / hand-history parser, Settings / hotkey, Installer / updates, Other]
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options: [Windows 11, Windows 10, macOS (Apple Silicon), macOS (Intel), Linux (X11), Linux (Wayland)]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Tableread version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: room
+    attributes:
+      label: Poker room and client version
+      description: The room must be one where Tableread shows Allowed or Check. Reports about making it run on a room that bans HUDs are closed.
+      placeholder: "Winamax, client 5.x, 6-max cash"
+  - type: input
+    id: display
+    attributes:
+      label: Display setup
+      placeholder: "2 monitors, 150% scaling, 4 tiled tables"
+  - type: textarea
+    id: sample
+    attributes:
+      label: Hand history or log (screen names removed)
+      render: text
