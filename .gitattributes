@@ -1,0 +1,4 @@
+assets/** linguist-vendored
+*.svg linguist-vendored
+*.md linguist-documentation
+.github/** linguist-vendored

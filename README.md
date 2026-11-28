@@ -19,7 +19,7 @@ A **poker HUD overlay** with six numbers per opponent, a **pot odds** panel that
 [![Download Tableread poker HUD for macOS](https://img.shields.io/badge/Download%20for-macOS-46e8ff?style=for-the-badge&labelColor=0f1114)](https://github.com/nucleusbiomancerstir/poker-tableread/releases/latest/download/poker-tableread.zip)
 [![Download Tableread poker HUD for Linux](https://img.shields.io/badge/Download%20for-Linux-46e8ff?style=for-the-badge&labelColor=0f1114)](https://github.com/nucleusbiomancerstir/poker-tableread/releases/latest/download/poker-tableread.zip)
 
-**English** · [Español](README.es.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [简体中文](README.zh-CN.md) · [ไทย](README.th.md)
+**English**
 
 <img src="assets/gifs/poker-hud-stats-pot-odds-live.gif" width="92%" alt="Poker HUD overlay live: the side panel follows the opponent in the hand, the turn card lands, a $6.25 bet arrives and the pot odds panel shows 4.0 to 1 with 20.0% equity needed">
 
