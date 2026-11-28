@@ -382,7 +382,7 @@ Ideas and votes: [Discussions](https://github.com/nucleusbiomancerstir/poker-tab
 ![SQLite](https://img.shields.io/badge/SQLite-local%20database-22262c?style=flat-square&labelColor=0f1114)
 ![TypeScript](https://img.shields.io/badge/TypeScript-interface-22262c?style=flat-square&labelColor=0f1114)
 
-A Tauri 2 shell, a Rust core that parses hand histories and computes the stats, and a single SQLite file for the database. The overlay is a transparent, click-through window placed over the table. The design source for every screen is in [`design/`](design/DESIGN.md).
+A Tauri 2 shell, a Rust core that parses hand histories and computes the stats, and a single SQLite file for the database. The overlay is a transparent, click-through window placed over the table. The design source for every screen is in the design notes.
 
 <a id="contributing"></a>
 ## Contributing

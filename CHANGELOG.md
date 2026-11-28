@@ -19,7 +19,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 - Windows installer and portable zip, macOS universal DMG, Linux AppImage and .deb.
 
 ### Notes
-- Room rules reflect what could be found on 27 November 2026 and are listed with their sources in `design/DESIGN.md`. Check the room's own rules before you play.
+- Room rules reflect what could be found on 27 November 2026 and are listed with their sources in the design notes. Check the room's own rules before you play.
 
 [Unreleased]: https://github.com/nucleusbiomancerstir/poker-tableread/compare/v1.0.0...HEAD
 [1.0.0]: https://github.com/nucleusbiomancerstir/poker-tableread/releases/tag/v1.0.0
