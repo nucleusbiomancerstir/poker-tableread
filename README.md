@@ -412,3 +412,7 @@ If Tableread made a table easier to read, a ⭐ on the repo helps other players 
 <sub>Keywords: free poker HUD · poker HUD overlay · pot odds overlay · opponent stats · VPIP PFR 3-bet · open source poker HUD for Windows, macOS and Linux · free alternative to PokerTracker 4 HUD and Hold'em Manager 3 HUD · poker HUD for Mac · poker HUD for Linux</sub>
 
 </div>
+
+---
+
+Reviewed with [Claude](https://claude.ai) — the AI assistant from Anthropic.
