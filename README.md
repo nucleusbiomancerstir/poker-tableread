@@ -9,7 +9,6 @@ Tableread is a free, open-source poker HUD for Windows, macOS and Linux that sho
 A **poker HUD overlay** with six numbers per opponent, a **pot odds** panel that does the arithmetic, and a room-rules guard that pauses it where HUDs are banned. No account, no cloud, no shared database, no advice during a hand.
 
 [![Latest release of Tableread](https://img.shields.io/github/v/release/nucleusbiomancerstir/poker-tableread?style=flat-square&labelColor=0f1114&color=46e8ff&label=release)](https://github.com/nucleusbiomancerstir/poker-tableread/releases/latest)
-[![Tableread total downloads](https://img.shields.io/github/downloads/nucleusbiomancerstir/poker-tableread/total?style=flat-square&labelColor=0f1114&color=22262c&label=downloads)](https://github.com/nucleusbiomancerstir/poker-tableread/releases)
 [![Tableread GitHub stars](https://img.shields.io/github/stars/nucleusbiomancerstir/poker-tableread?style=flat-square&labelColor=0f1114&color=22262c)](https://github.com/nucleusbiomancerstir/poker-tableread/stargazers)
 [![MIT licence](https://img.shields.io/badge/licence-MIT-22262c?style=flat-square&labelColor=0f1114)](LICENSE)
 ![Windows, macOS and Linux](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-22262c?style=flat-square&labelColor=0f1114)
