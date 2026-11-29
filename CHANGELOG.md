@@ -5,6 +5,17 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-11-29
+
+### Added
+- Stat box can show four stats at once with the fourth slot configurable
+- Pot odds panel gets the effective stack behind, not only the pot
+
+### Fixed
+- Hand history import from GGPoker folders with non-ASCII characters
+
+**Windows 10/11, macOS, Linux. MIT license.**
+
 ## [1.0.0] - 2026-11-27
 
 ### Added
