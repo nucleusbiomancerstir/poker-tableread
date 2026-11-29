@@ -38,7 +38,7 @@ npm run tauri dev
 - Parser changes come with a test file: an anonymised hand history and the stats it must produce.
 - Stat definitions follow `README.md` → Glossary. If you change a definition, change the glossary in the same PR.
 - No new network requests without discussion. Tableread is offline-first: the only requests are the update check and the rules list.
-- UI changes follow `design notes` (SF Pro by family name with the system stack after it, one flat accent `#46e8ff`, flat fills only, no blurred shadows, no emoji in the UI). Re-render the screenshots with `python design/render.py .`
+- UI changes follow `design notes` (SF Pro by family name with the system stack after it, one flat accent `#46e8ff`, flat fills only, no blurred shadows, no emoji in the UI). Re-render the screenshots with `re-render the screenshots`
 - Update `CHANGELOG.md` under **Unreleased**.
 
 ## Translations
