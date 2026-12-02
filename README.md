@@ -37,7 +37,7 @@ A **poker HUD overlay** with six numbers per opponent, a **pot odds** panel that
 | **What it never does** | No advice during a hand, no solver output, no bot, no clicks on your behalf |
 | **Room rules** | A built-in, dated list. Paused on rooms that ban HUDs, on only where trackers are reported allowed (at time of writing, late 2026) |
 | **Alternative to** | The HUD part of PokerTracker 4, Hold'em Manager 3, Hand2Note and DriveHUD |
-| **Version** | 1.5.0 |
+| **Version** | 1.6.0 |
 
 <a id="contents"></a>
 ## Field manual: contents
