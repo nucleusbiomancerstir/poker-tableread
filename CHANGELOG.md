@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.6.2 — 06 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Table scan handles rooms that rename their tables mid-session
+- Player notes survive a database compact
+
 ## 1.6.1 — 05 December 2026
 
 A maintenance release.
