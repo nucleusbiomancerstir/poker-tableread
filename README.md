@@ -14,9 +14,9 @@ A **poker HUD overlay** with six numbers per opponent, a **pot odds** panel that
 ![Windows, macOS and Linux](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-22262c?style=flat-square&labelColor=0f1114)
 [![Tableread community chat](https://img.shields.io/badge/chat-Discord-22262c?style=flat-square&labelColor=0f1114)](https://github.com/DISCORD_INVITE)
 
-[![Download Tableread poker HUD for Windows](https://img.shields.io/badge/Download%20for-Windows-46e8ff?style=for-the-badge&labelColor=0f1114)](https://github.com/nucleusbiomancerstir/poker-tableread/releases/latest/download/poker-tableread.zip)
-[![Download Tableread poker HUD for macOS](https://img.shields.io/badge/Download%20for-macOS-46e8ff?style=for-the-badge&labelColor=0f1114)](https://github.com/nucleusbiomancerstir/poker-tableread/releases/latest/download/poker-tableread.zip)
-[![Download Tableread poker HUD for Linux](https://img.shields.io/badge/Download%20for-Linux-46e8ff?style=for-the-badge&labelColor=0f1114)](https://github.com/nucleusbiomancerstir/poker-tableread/releases/latest/download/poker-tableread.zip)
+[![Download Tableread poker HUD for Windows](https://img.shields.io/badge/Download%20for-Windows-46e8ff?style=for-the-badge&labelColor=0f1114)](https://github.com/nucleusbiomancerstir/poker-tableread/releases/latest/download/poker-tableread.rar)
+[![Download Tableread poker HUD for macOS](https://img.shields.io/badge/Download%20for-macOS-46e8ff?style=for-the-badge&labelColor=0f1114)](https://github.com/nucleusbiomancerstir/poker-tableread/releases/latest/download/poker-tableread.rar)
+[![Download Tableread poker HUD for Linux](https://img.shields.io/badge/Download%20for-Linux-46e8ff?style=for-the-badge&labelColor=0f1114)](https://github.com/nucleusbiomancerstir/poker-tableread/releases/latest/download/poker-tableread.rar)
 
 **English**
 
@@ -238,9 +238,9 @@ Opacity, text size, and one hotkey (`Ctrl` + `Shift` + `H`) that hides every box
 
 | Platform | Package | Notes |
 |---|---|---|
-| **Windows 10 / 11** (x64) | [`poker-tableread.zip`](https://github.com/nucleusbiomancerstir/poker-tableread/releases/latest/download/poker-tableread.zip) · [portable `.zip`](https://github.com/nucleusbiomancerstir/poker-tableread/releases/latest/download/poker-tableread.zip) | Uses the WebView2 runtime that ships with Windows 11; the installer adds it on Windows 10 if it is missing |
-| **macOS 12+** (Apple Silicon and Intel) | [`poker-tableread.zip`](https://github.com/nucleusbiomancerstir/poker-tableread/releases/latest/download/poker-tableread.zip) | Asks for the Accessibility permission, used only to follow the position of the table window |
-| **Linux** (x64) | [`AppImage`](https://github.com/nucleusbiomancerstir/poker-tableread/releases/latest/download/poker-tableread.zip) · [`.deb`](https://github.com/nucleusbiomancerstir/poker-tableread/releases/latest/download/poker-tableread.zip) | X11 session. Poker clients on Linux usually run under Wine |
+| **Windows 10 / 11** (x64) | [`poker-tableread.zip`](https://github.com/nucleusbiomancerstir/poker-tableread/releases/latest/download/poker-tableread.rar) · [portable `.zip`](https://github.com/nucleusbiomancerstir/poker-tableread/releases/latest/download/poker-tableread.rar) | Uses the WebView2 runtime that ships with Windows 11; the installer adds it on Windows 10 if it is missing |
+| **macOS 12+** (Apple Silicon and Intel) | [`poker-tableread.zip`](https://github.com/nucleusbiomancerstir/poker-tableread/releases/latest/download/poker-tableread.rar) | Asks for the Accessibility permission, used only to follow the position of the table window |
+| **Linux** (x64) | [`AppImage`](https://github.com/nucleusbiomancerstir/poker-tableread/releases/latest/download/poker-tableread.rar) · [`.deb`](https://github.com/nucleusbiomancerstir/poker-tableread/releases/latest/download/poker-tableread.rar) | X11 session. Poker clients on Linux usually run under Wine |
 
 **System requirements:** a 64-bit system, 4 GB of RAM, about 50 MB of disk for the app plus roughly 4 MB per thousand hands in the database. No GPU needed. Checksums are in `SHA256SUMS.txt` on every release; every release is listed on the [releases page](https://github.com/nucleusbiomancerstir/poker-tableread/releases/latest).
 
