@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.6.4 — 09 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Table scan handles rooms with renamed tables mid-session
+- Player notes open instantly on large pools
+
 ## 1.6.3 — 07 December 2026
 
 A maintenance release.
