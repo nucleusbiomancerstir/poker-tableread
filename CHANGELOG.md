@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.6.5 — 10 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Table scan keeps window positions on monitor changes
+- Player notes handle 10k-hand pools
+
 ## 1.6.4 — 09 December 2026
 
 A maintenance release.

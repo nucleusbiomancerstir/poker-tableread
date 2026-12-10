@@ -1,6 +1,6 @@
 [package]
 name = "tableread"
-version = "1.6.4"
+version = "1.6.5"
 description = "Tableread"
 authors = ["nucleusbiomancerstir"]
 license = "MIT"
